@@ -8,7 +8,7 @@ Water testing plays a crucial role in protecting public health and maintaining e
 
 What is Water Testing?
 
-[text](https://krishnametlab.com/water-testing-lab) is the process of analyzing water samples to determine their quality, purity, and safety for specific uses. The testing procedure helps identify contaminants, harmful microorganisms, dissolved chemicals, and other substances that may affect water quality.
+[Water Testing](https://krishnametlab.com/water-testing-lab) is the process of analyzing water samples to determine their quality, purity, and safety for specific uses. The testing procedure helps identify contaminants, harmful microorganisms, dissolved chemicals, and other substances that may affect water quality.
 
 The objective of water testing is to ensure that water meets regulatory standards and is safe for consumption or industrial applications. Depending on the intended use of water, different types of tests may be performed to evaluate its characteristics.
 
