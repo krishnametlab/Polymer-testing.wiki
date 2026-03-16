@@ -8,7 +8,7 @@ Key Updates in RoHS Regulations
 ✅ Potential New Restricted Substances – More chemicals, such as phthalates and perfluorinated compounds, may soon be added to the restricted list.
 ✅ Global Expansion – Countries outside the EU, including India, China, and the U.S., are introducing stricter RoHS laws.
 
-Businesses must test their products to ensure compliance. If you're looking for verification, a [RoHS testing lab in Delhi NCR](https://krishnametlab.com/rohs-compliance-testing-lab) can help confirm that your products meet the latest safety standards.
+Businesses must test their products to ensure compliance. If you're looking for verification, a [RoHS testing lab in Delhi NCR](https://krishnametlab.com/rohs-testing-laboratory-india) can help confirm that your products meet the latest safety standards.
 
 Latest REACH Testing Updates
 The European Chemicals Agency (ECHA) has updated the REACH Candidate List, adding five new hazardous chemicals. Companies using these substances must comply with strict reporting and safety measures.
